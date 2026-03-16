@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Công việc chuẩn bị Tết</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+width:420px;
+background:white;
+border-radius:12px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.header{
+background:#cc2323;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.header h2{
+margin-bottom:5px;
+}
+
+.header p{
+font-size:13px;
+opacity:0.9;
+}
+
+.todo-list{
+padding:20px;
+}
+
+.todo-item{
+display:flex;
+align-items:center;
+gap:10px;
+background:#ece6cc;
+padding:14px;
+border-radius:8px;
+margin-bottom:12px;
+cursor:pointer;
+border-left:5px solid orange;
+transition:0.2s;
+}
+
+.todo-item:hover{
+transform:scale(1.02);
+}
+
+.circle{
+width:18px;
+height:18px;
+border:2px solid #aaa;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:12px;
+}
+
+.done{
+background:#cfe8cf;
+border-left:5px solid green;
+}
+
+.done .circle{
+background:green;
+color:white;
+border:none;
+}
+
+.done .task{
+text-decoration:line-through;
+color:#555;
+}
+
+.footer{
+text-align:center;
+font-size:12px;
+padding:10px;
+color:#777;
+border-top:1px solid #eee;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<h2>Công việc chuẩn bị Tết</h2>
+<p>Click để đánh dấu hoàn thành</p>
+</div>
+
+<div id="todoList" class="todo-list"></div>
+
+<div class="footer">
+Trạng thái được lưu tự động vào localStorage • Refresh để kiểm tra
+</div>
+
+</div>
+
+<script src="ex2.js"></script>
+
+</body>
+</html>
